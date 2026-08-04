@@ -69,6 +69,7 @@ if(MATH_LIBRARY)
 endif()
 
 target_compile_definitions(plutosvg PRIVATE PLUTOSVG_BUILD PLUTOVG_BUILD)
+target_compile_definitions(plutosvg PRIVATE PLUTOVG_DISABLE_FONT_FACE_CACHE_LOAD)
 if(NOT BUILD_SHARED_LIBS)
     target_compile_definitions(plutosvg PUBLIC PLUTOSVG_BUILD_STATIC)
 endif()
